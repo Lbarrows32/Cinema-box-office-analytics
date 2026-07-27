@@ -1,0 +1,121 @@
+Screening ID,Show Date,Genre,Film Title,Screen,Show Time,Seat Capacity,Tickets Sold,Gross Revenue ($),Budgeted Revenue ($),Occupancy %,Avg Ticket Price ($),Customer Type,Format Premium,Notes
+SCR-2024-01001,2024-03-02,Sci-Fi,Exoplanet,Screen 5 – Standard,13:00,205,149,1881.87,1937.25,0.7268292682926829,12.63,Carer + Companion,Standard 2D,
+SCR-2024-01002,2024-04-06,Comedy,Office Chaos,Screen 7 – Standard,15:30,195,140,2034.2,1526.85,0.717948717948718,14.53,School Group,Standard 2D,sold out – extended run
+SCR-2024-01003,2024-06-08,Animation,Breezy Island 2,Screen 4 – Standard,15:30,210,143,1993.42,2097.9,0.680952380952381,13.94,Student,Dolby Atmos,
+SCR-2024-01004,2024-11-30,Horror / Thriller,The Hollow,Screen 7 – Standard,22:45,195,178,2392.32,1684.8,0.9128205128205128,13.44,Carer + Companion,3D,
+SCR-2024-01005,2024-04-23,Comedy,Office Chaos,Screen 3 – Standard,10:30,220,115,1553.65,1722.6,0.5227272727272727,13.51,General Public,Standard 2D,
+SCR-2024-01006,2024-10-01,Romance,Forever Late,Screen 5 – Standard,22:45,205,82,1129.96,1217.7,0.4,13.78,Carer + Companion,Standard 2D,
+SCR-2024-01007,2024-05-20,Drama,Quiet Hours,Screen 1 – IMAX,15:30,324,180,3960,3790.8,0.5555555555555556,22,Senior,Standard 2D,
+SCR-2024-01008,2024-06-26,Foreign Language,La Promesa,Screen 8 – Mini,18:00,80,26,270.4,246.4,0.325,10.4,School Group,Standard 2D,mid-week poor attendance – consider matinee
+SCR-2024-01009,2024-06-14,Animation,Breezy Island 2,Screen 3 – Standard,22:45,220,202,2753.26,2197.8,0.9181818181818182,13.63,Member,4DX,mid-week poor attendance – consider matinee
+SCR-2024-01010,2024-03-07,Documentary,The Last Vote,Screen 8 – Mini,18:00,80,14,143.5,281.6,0.175,10.25,Senior,IMAX,mid-week poor attendance – consider matinee
+SCR-2024-01011,2024-09-21,Sci-Fi,Binary Star,Screen 5 – Standard,22:45,205,125,1606.25,1937.25,0.6097560975609756,12.85,Member,Standard 2D,pre-sales strong – increase screen allocation
+SCR-2024-01012,2024-08-08,Foreign Language,La Promesa,Screen 8 – Mini,13:00,80,13,153.4,246.4,0.1625,11.8,Member,IMAX,school group booking
+SCR-2024-01013,2024-09-03,Comedy,Three Weddings,Screen 2 – Premium,20:30,180,124,2396.92,1879.2,0.6888888888888889,19.33,General Public,Standard 2D,sold out – extended run
+SCR-2024-01014,2024-12-25,Comedy,Super Awkward,Screen 4 – Standard,10:30,210,107,1515.12,1644.3,0.5095238095238095,14.16,General Public,IMAX,
+SCR-2024-01015,2024-08-31,Comedy,Super Awkward,Screen 3 – Standard,18:00,220,143,1987.7,1722.6,0.65,13.9,General Public,Standard 2D,
+SCR-2024-01016,2024-10-22,Romance,Forever Late,Screen 7 – Standard,18:00,195,83,1035.84,1158.3,0.4256410256410256,12.48,General Public,IMAX,pre-sales strong – increase screen allocation
+SCR-2024-01017,2024-10-26,Documentary,The Last Vote,Screen 8 – Mini,10:30,80,25,269.75,281.6,0.3125,10.79,School Group,Standard 2D,
+SCR-2024-01018,2024-01-07,Sci-Fi,Exoplanet,Screen 5 – Standard,13:00,205,172,2167.2,1937.25,0.8390243902439024,12.6,Member,3D,
+SCR-2024-01019,2024-01-24,Family,The Friendly Giant,Screen 3 – Standard,20:30,220,153,2021.13,2019.6,0.6954545454545454,13.21,Senior,Standard 2D,school group booking
+SCR-2024-01020,2024-01-06,Horror / Thriller,The Hollow,Screen 3 – Standard,10:30,220,101,1398.85,1900.8,0.4590909090909091,13.85,School Group,3D,
+SCR-2024-01021,2024-07-14,Romance,April in Florence,Screen 3 – Standard,22:45,220,87,1159.71,1306.8,0.39545454545454545,13.33,Carer + Companion,4DX,
+SCR-2024-01022,2024-04-20,Action / Blockbuster,Ironclad Dawn,Screen 2 – Premium,20:30,180,144,2543.04,2656.8,0.8,17.66,General Public,IMAX,
+SCR-2024-01023,2024-09-29,Action / Blockbuster,Thunderstrike,Screen 2 – Premium,13:00,180,138,2405.34,2656.8,0.7666666666666667,17.43,Senior,IMAX,
+SCR-2024-01024,2024-01-14,Romance,Forever Late,Screen 8 – Mini,13:00,80,26,307.32,387.2,0.325,11.82,Senior,Dolby Atmos,
+SCR-2024-01025,2024-03-17,Drama,Quiet Hours,Screen 3 – Standard,20:30,220,139,1737.5,1544.4,0.6318181818181818,12.5,Carer + Companion,Standard 2D,
+SCR-2024-01026,2024-01-05,Animation,Luminos,Screen 6 – 4DX,10:30,120,84,1664.88,1776,0.7,19.82,Carer + Companion,3D,pre-sales strong – increase screen allocation
+SCR-2024-01027,2024-11-09,Action / Blockbuster,Thunderstrike,Screen 1 – IMAX,20:30,324,274,6502.02,5977.8,0.845679012345679,23.73,School Group,IMAX,school group booking
+SCR-2024-01028,2024-10-13,Foreign Language,La Promesa,Screen 8 – Mini,10:30,80,4,47.24,246.4,0.05,11.81,General Public,Standard 2D,
+SCR-2024-01029,2024-04-04,Foreign Language,La Promesa,Screen 8 – Mini,10:30,80,0,0,246.4,0,11.24,Carer + Companion,IMAX,mid-week poor attendance – consider matinee
+SCR-2024-01030,2024-04-23,Animation,Luminos,Screen 3 – Standard,10:30,220,158,2158.28,2197.8,0.7181818181818181,13.66,Member,Standard 2D,
+SCR-2024-01031,2024-05-28,Foreign Language,Tokyo Slow,Screen 8 – Mini,15:30,80,19,216.79,246.4,0.2375,11.41,Senior,Standard 2D,
+SCR-2024-01032,2024-04-25,Drama,The Last Autumn,Screen 1 – IMAX,10:30,324,238,5283.6,3790.8,0.7345679012345679,22.2,Member,4DX,
+SCR-2024-01033,2024-03-01,Animation,The Painted World,Screen 5 – Standard,22:45,205,154,1975.82,2047.95,0.751219512195122,12.83,Student,3D,mid-week poor attendance – consider matinee
+SCR-2024-01034,2024-02-13,Action / Blockbuster,Thunderstrike,Screen 1 – IMAX,15:30,324,276,5950.56,5977.8,0.8518518518518519,21.56,Carer + Companion,Standard 2D,
+SCR-2024-01035,2024-12-05,Sci-Fi,Exoplanet,Screen 5 – Standard,13:00,205,203,2624.79,1937.25,0.9902439024390244,12.93,Carer + Companion,4DX,pre-sales strong – increase screen allocation
+SCR-2024-01036,2024-09-13,Foreign Language,Fjord,Screen 8 – Mini,20:30,80,39,413.01,246.4,0.4875,10.59,General Public,3D,
+SCR-2024-01037,2024-08-25,Horror / Thriller,Night Watch,Screen 6 – 4DX,13:00,120,84,1722,1536,0.7,20.5,School Group,Dolby Atmos,pre-sales strong – increase screen allocation
+SCR-2024-01038,2024-04-10,Animation,Breezy Island 2,Screen 3 – Standard,20:30,220,132,1661.88,2197.8,0.6,12.59,School Group,Standard 2D,
+SCR-2024-01039,2024-06-25,Action / Blockbuster,Thunderstrike,Screen 6 – 4DX,13:00,120,84,1683.36,1968,0.7,20.04,General Public,Dolby Atmos,
+SCR-2024-01040,2024-01-26,Comedy,Three Weddings,Screen 5 – Standard,18:00,205,135,1935.9,1605.15,0.6585365853658537,14.34,School Group,IMAX,sold out – extended run
+SCR-2024-01041,2024-06-07,Horror / Thriller,Night Watch,Screen 3 – Standard,18:00,220,143,1930.5,1900.8,0.65,13.5,Senior,Standard 2D,
+SCR-2024-01042,2024-05-10,Romance,Still Waters,Screen 3 – Standard,22:45,220,67,962.79,1306.8,0.30454545454545456,14.37,Senior,4DX,
+SCR-2024-01043,2024-06-29,Documentary,Running Free,Screen 8 – Mini,13:00,80,22,236.72,281.6,0.275,10.76,Student,Standard 2D,
+SCR-2024-01044,2024-10-10,Animation,Luminos,Screen 5 – Standard,13:00,205,169,2394.73,2047.95,0.824390243902439,14.17,Member,Dolby Atmos,
+SCR-2024-01045,2024-02-13,Comedy,Super Awkward,Screen 4 – Standard,22:45,210,136,1965.2,1644.3,0.6476190476190476,14.45,Carer + Companion,3D,
+SCR-2024-01046,2024-10-09,Family,Skywatcher,Screen 3 – Standard,15:30,220,141,1988.1,2019.6,0.6409090909090909,14.1,Member,Dolby Atmos,
+SCR-2024-01047,2024-01-25,Comedy,Office Chaos,Screen 1 – IMAX,22:45,324,224,4757.76,4228.2,0.691358024691358,21.24,General Public,4DX,
+SCR-2024-01048,2024-03-28,Animation,The Painted World,Screen 4 – Standard,20:30,210,110,1588.4,2097.9,0.5238095238095238,14.44,Carer + Companion,4DX,
+SCR-2024-01049,2024-10-22,Drama,The Last Autumn,Screen 5 – Standard,22:45,205,106,1524.28,1439.1,0.5170731707317073,14.38,Carer + Companion,Standard 2D,school group booking
+SCR-2024-01050,2024-05-24,Documentary,Oceans Unseen,Screen 8 – Mini,10:30,80,34,357.68,281.6,0.425,10.52,General Public,IMAX,pre-sales strong – increase screen allocation
+SCR-2024-01051,2024-09-18,Comedy,Super Awkward,Screen 8 – Mini,22:45,80,50,537,510.4,0.625,10.74,Student,4DX,
+SCR-2024-01052,2024-01-23,Foreign Language,La Promesa,Screen 8 – Mini,20:30,80,20,231.6,246.4,0.25,11.58,Carer + Companion,IMAX,
+SCR-2024-01053,2024-08-12,Romance,Still Waters,Screen 8 – Mini,13:00,80,22,242.22,387.2,0.275,11.01,Student,Standard 2D,mid-week poor attendance – consider matinee
+SCR-2024-01054,2024-05-15,Action / Blockbuster,Apex Protocol,Screen 1 – IMAX,20:30,324,314,7002.2,5977.8,0.9691358024691358,22.3,Member,Standard 2D,sold out – extended run
+SCR-2024-01055,2024-03-30,Foreign Language,Tokyo Slow,Screen 8 – Mini,18:00,80,20,213.4,246.4,0.25,10.67,Senior,3D,
+SCR-2024-01056,2024-01-07,Animation,Luminos,Screen 6 – 4DX,22:45,120,88,1828.64,1776,0.7333333333333333,20.78,Carer + Companion,Standard 2D,school group booking
+SCR-2024-01057,2024-04-01,Horror / Thriller,Night Watch,Screen 6 – 4DX,18:00,120,79,1689.81,1536,0.6583333333333333,21.39,General Public,Dolby Atmos,mid-week poor attendance – consider matinee
+SCR-2024-01058,2024-09-09,Family,Petal & Pod,Screen 7 – Standard,22:45,195,94,1212.6,1790.1,0.48205128205128206,12.9,General Public,Standard 2D,school group booking
+SCR-2024-01059,2024-06-25,Foreign Language,Fjord,Screen 8 – Mini,22:45,80,8,84.16,246.4,0.1,10.52,Student,IMAX,
+SCR-2024-01060,2024-02-16,Comedy,Super Awkward,Screen 2 – Premium,10:30,180,105,1975.05,1879.2,0.5833333333333334,18.81,Senior,Standard 2D,pre-sales strong – increase screen allocation
+SCR-2024-01061,2024-08-01,Comedy,Office Chaos,Screen 4 – Standard,15:30,210,112,1579.2,1644.3,0.5333333333333333,14.1,Carer + Companion,IMAX,
+SCR-2024-01062,2024-07-11,Foreign Language,Tokyo Slow,Screen 8 – Mini,20:30,80,36,397.8,246.4,0.45,11.05,General Public,Dolby Atmos,school group booking
+SCR-2024-01063,2024-03-19,Family,Petal & Pod,Screen 3 – Standard,13:00,220,192,2449.92,2019.6,0.8727272727272727,12.76,Student,Dolby Atmos,mid-week poor attendance – consider matinee
+SCR-2024-01064,2024-01-09,Horror / Thriller,Beneath the Static,Screen 6 – 4DX,10:30,120,54,1027.08,1536,0.45,19.02,School Group,Standard 2D,pre-sales strong – increase screen allocation
+SCR-2024-01065,2024-07-24,Documentary,The Last Vote,Screen 8 – Mini,10:30,80,21,248.64,281.6,0.2625,11.84,Carer + Companion,Dolby Atmos,
+SCR-2024-01066,2024-11-11,Animation,Breezy Island 2,Screen 6 – 4DX,10:30,120,57,1158.24,1776,0.475,20.32,Member,Standard 2D,school group booking
+SCR-2024-01067,2024-12-11,Drama,Salt & Tears,Screen 8 – Mini,22:45,80,63,720.72,457.6,0.7875,11.44,Senior,Standard 2D,
+SCR-2024-01068,2024-07-23,Foreign Language,Tokyo Slow,Screen 8 – Mini,22:45,80,30,313.2,246.4,0.375,10.44,School Group,Dolby Atmos,
+SCR-2024-01069,2024-03-19,Horror / Thriller,Night Watch,Screen 3 – Standard,13:00,220,119,1683.85,1900.8,0.5409090909090909,14.15,Student,Standard 2D,
+SCR-2024-01070,2024-12-19,Family,Petal & Pod,Screen 5 – Standard,18:00,205,139,1937.66,1881.9,0.6780487804878049,13.94,General Public,4DX,
+SCR-2024-01071,2024-03-15,Documentary,Oceans Unseen,Screen 8 – Mini,10:30,80,37,414.4,281.6,0.4625,11.2,General Public,Standard 2D,mid-week poor attendance – consider matinee
+SCR-2024-01072,2024-02-20,Horror / Thriller,Beneath the Static,Screen 6 – 4DX,20:30,120,88,1735.36,1536,0.7333333333333333,19.72,General Public,3D,pre-sales strong – increase screen allocation
+SCR-2024-01073,2024-01-20,Foreign Language,La Promesa,Screen 8 – Mini,10:30,80,21,228.48,246.4,0.2625,10.88,Member,Standard 2D,
+SCR-2024-01074,2024-07-16,Action / Blockbuster,Apex Protocol,Screen 1 – IMAX,20:30,324,261,5507.1,5977.8,0.8055555555555556,21.1,Carer + Companion,4DX,
+SCR-2024-01075,2024-03-29,Documentary,Oceans Unseen,Screen 8 – Mini,22:45,80,35,399.35,281.6,0.4375,11.41,Carer + Companion,Standard 2D,
+SCR-2024-01076,2024-05-05,Romance,Forever Late,Screen 2 – Premium,20:30,180,74,1392.68,1425.6,0.4111111111111111,18.82,School Group,Standard 2D,mid-week poor attendance – consider matinee
+SCR-2024-01077,2024-04-03,Family,The Friendly Giant,Screen 2 – Premium,13:00,180,146,2746.26,2203.2,0.8111111111111111,18.81,Member,Dolby Atmos,sold out – extended run
+SCR-2024-01078,2024-01-28,Drama,The Last Autumn,Screen 4 – Standard,18:00,210,119,1608.88,1474.2,0.5666666666666667,13.52,Carer + Companion,Standard 2D,
+SCR-2024-01079,2024-08-15,Drama,Salt & Tears,Screen 2 – Premium,13:00,180,110,2130.7,1684.8,0.6111111111111112,19.37,General Public,IMAX,
+SCR-2024-01080,2024-05-19,Sci-Fi,Binary Star,Screen 5 – Standard,22:45,205,148,1895.88,1937.25,0.7219512195121951,12.81,Member,3D,sold out – extended run
+SCR-2024-01081,2024-06-07,Sci-Fi,Exoplanet,Screen 4 – Standard,22:45,210,134,1823.74,1984.5,0.638095238095238,13.61,Member,Standard 2D,
+SCR-2024-01082,2024-06-01,Comedy,Three Weddings,Screen 2 – Premium,15:30,180,107,1903.53,1879.2,0.5944444444444444,17.79,General Public,IMAX,
+SCR-2024-01083,2024-08-07,Animation,Luminos,Screen 4 – Standard,10:30,210,129,1839.54,2097.9,0.6142857142857143,14.26,School Group,3D,
+SCR-2024-01084,2024-05-22,Action / Blockbuster,Apex Protocol,Screen 6 – 4DX,13:00,120,87,1744.35,1968,0.725,20.05,General Public,Standard 2D,
+SCR-2024-01085,2024-08-19,Sci-Fi,Exoplanet,Screen 7 – Standard,15:30,195,151,2142.69,1842.75,0.7743589743589744,14.19,General Public,Standard 2D,sold out – extended run
+SCR-2024-01086,2024-02-28,Documentary,Oceans Unseen,Screen 8 – Mini,18:00,80,16,176.96,281.6,0.2,11.06,Student,3D,
+SCR-2024-01087,2024-12-15,Documentary,Oceans Unseen,Screen 8 – Mini,10:30,80,22,231.22,281.6,0.275,10.51,Carer + Companion,Dolby Atmos,school group booking
+SCR-2024-01088,2024-06-08,Family,Skywatcher,Screen 3 – Standard,15:30,220,124,1807.92,2019.6,0.5636363636363636,14.58,Student,Standard 2D,
+SCR-2024-01089,2024-11-26,Drama,Salt & Tears,Screen 2 – Premium,10:30,180,103,1984.81,1684.8,0.5722222222222222,19.27,Carer + Companion,Standard 2D,
+SCR-2024-01090,2024-05-17,Romance,Forever Late,Screen 1 – IMAX,10:30,324,108,2445.12,3207.6,0.3333333333333333,22.64,Student,Standard 2D,
+SCR-2024-01091,2024-03-16,Horror / Thriller,Beneath the Static,Screen 2 – Premium,13:00,180,148,2625.52,2073.6,0.8222222222222222,17.74,School Group,Standard 2D,
+SCR-2024-01092,2024-07-24,Drama,Salt & Tears,Screen 7 – Standard,10:30,195,137,1845.39,1368.9,0.7025641025641025,13.47,General Public,IMAX,pre-sales strong – increase screen allocation
+SCR-2024-01093,2024-09-07,Comedy,Office Chaos,Screen 5 – Standard,22:45,205,100,1391,1605.15,0.4878048780487805,13.91,Carer + Companion,3D,pre-sales strong – increase screen allocation
+SCR-2024-01094,2024-06-26,Documentary,Running Free,Screen 8 – Mini,18:00,80,28,309.96,281.6,0.35,11.07,Senior,3D,
+SCR-2024-01095,2024-04-17,Documentary,The Last Vote,Screen 8 – Mini,22:45,80,0,0,281.6,0,10.51,Carer + Companion,Standard 2D,
+SCR-2024-01096,2024-05-06,Horror / Thriller,The Hollow,Screen 2 – Premium,18:00,180,146,2795.9,2073.6,0.8111111111111111,19.15,Senior,3D,
+SCR-2024-01097,2024-06-29,Action / Blockbuster,Apex Protocol,Screen 1 – IMAX,10:30,324,322,7586.32,5977.8,0.9938271604938271,23.56,Carer + Companion,4DX,
+SCR-2024-01098,2024-03-21,Animation,Luminos,Screen 1 – IMAX,18:00,324,183,3998.55,5394.6,0.5648148148148148,21.85,General Public,Standard 2D,sold out – extended run
+SCR-2024-01099,2024-08-28,Drama,Quiet Hours,Screen 8 – Mini,22:45,80,30,347.4,457.6,0.375,11.58,General Public,Dolby Atmos,sold out – extended run
+SCR-2024-01100,2024-02-10,Comedy,Super Awkward,Screen 2 – Premium,22:45,180,108,2094.12,1879.2,0.6,19.39,School Group,4DX,
+SCR-2024-01101,2024-04-01,Comedy,Office Chaos,Screen 8 – Mini,22:45,80,43,481.6,510.4,0.5375,11.2,General Public,Dolby Atmos,
+SCR-2024-01102,2024-07-16,Sci-Fi,Exoplanet,Screen 4 – Standard,22:45,210,111,1395.27,1984.5,0.5285714285714286,12.57,Student,3D,
+SCR-2024-01103,2024-02-03,Animation,Breezy Island 2,Screen 4 – Standard,18:00,210,174,2469.06,2097.9,0.8285714285714286,14.19,Student,Standard 2D,mid-week poor attendance – consider matinee
+SCR-2024-01104,2024-05-03,Drama,Quiet Hours,Screen 6 – 4DX,10:30,120,66,1333.86,1248,0.55,20.21,Member,Dolby Atmos,
+SCR-2024-01105,2024-07-31,Action / Blockbuster,Apex Protocol,Screen 2 – Premium,22:45,180,159,2868.36,2656.8,0.8833333333333333,18.04,School Group,Dolby Atmos,school group booking
+SCR-2024-01106,2024-03-04,Family,Petal & Pod,Screen 3 – Standard,20:30,220,116,1510.32,2019.6,0.5272727272727272,13.02,School Group,Dolby Atmos,pre-sales strong – increase screen allocation
+SCR-2024-01107,2024-12-20,Comedy,Super Awkward,Screen 2 – Premium,22:45,180,67,1272.33,1879.2,0.37222222222222223,18.99,Carer + Companion,Dolby Atmos,
+SCR-2024-01108,2024-09-11,Horror / Thriller,The Hollow,Screen 2 – Premium,18:00,180,71,1336.93,2073.6,0.39444444444444443,18.83,Carer + Companion,4DX,pre-sales strong – increase screen allocation
+SCR-2024-01109,2024-10-11,Family,Skywatcher,Screen 4 – Standard,10:30,210,116,1448.84,1927.8,0.5523809523809524,12.49,School Group,Standard 2D,mid-week poor attendance – consider matinee
+SCR-2024-01110,2024-02-26,Comedy,Three Weddings,Screen 2 – Premium,10:30,180,97,1658.7,1879.2,0.5388888888888889,17.1,Carer + Companion,4DX,
+SCR-2024-01111,2024-01-24,Animation,Breezy Island 2,Screen 1 – IMAX,18:00,324,230,5430.3,5394.6,0.7098765432098766,23.61,Carer + Companion,Standard 2D,mid-week poor attendance – consider matinee
+SCR-2024-01112,2024-11-10,Comedy,Office Chaos,Screen 7 – Standard,13:00,195,98,1349.46,1526.85,0.5025641025641026,13.77,Student,IMAX,
+SCR-2024-01113,2024-06-06,Documentary,Running Free,Screen 8 – Mini,22:45,80,34,370.6,281.6,0.425,10.9,Member,Standard 2D,school group booking
+SCR-2024-01114,2024-08-29,Comedy,Super Awkward,Screen 2 – Premium,18:00,180,76,1288.96,1879.2,0.4222222222222222,16.96,Student,Dolby Atmos,
+SCR-2024-01115,2024-01-03,Family,The Friendly Giant,Screen 7 – Standard,22:45,195,85,1109.25,1790.1,0.4358974358974359,13.05,Student,3D,
+SCR-2024-01116,2024-07-20,Foreign Language,Tokyo Slow,Screen 8 – Mini,20:30,80,20,229.8,246.4,0.25,11.49,Carer + Companion,Standard 2D,sold out – extended run
+SCR-2024-01117,2024-10-19,Action / Blockbuster,Ironclad Dawn,Screen 6 – 4DX,15:30,120,110,2101,1968,0.9166666666666666,19.1,Senior,3D,
+SCR-2024-01118,2024-09-04,Horror / Thriller,The Hollow,Screen 5 – Standard,15:30,205,144,1954.08,1771.2,0.7024390243902439,13.57,Member,4DX,
+SCR-2024-01119,2024-09-01,Family,Petal & Pod,Screen 7 – Standard,10:30,195,133,1727.67,1790.1,0.6820512820512821,12.99,Carer + Companion,Standard 2D,
+SCR-2024-01120,2024-01-12,Horror / Thriller,Beneath the Static,Screen 6 – 4DX,22:45,120,46,854.22,1536,0.38333333333333336,18.57,Senior,Standard 2D,

@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Cinema Box Office Analytics</title>
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <h1>🎬 Cinema Box Office Analytics</h1>
+    <p class="subtitle">Screening logs, executive KPIs, genre performance &amp; revenue scenario planning</p>
+  </header>
+
+  <nav class="tabs">
+    <button class="tab-btn active" data-tab="summary">Executive Summary</button>
+    <button class="tab-btn" data-tab="genre">Genre / Monthly</button>
+    <button class="tab-btn" data-tab="screenings">Screening Log</button>
+    <button class="tab-btn" data-tab="scenario">Scenario Model</button>
+  </nav>
+
+  <main>
+    <section id="tab-summary" class="tab-panel active">
+      <div class="kpi-grid" id="kpi-grid"></div>
+    </section>
+
+    <section id="tab-genre" class="tab-panel">
+      <h2>Genre &amp; Monthly Performance</h2>
+      <table id="genre-table">
+        <thead>
+          <tr>
+            <th>Month</th><th>Genre</th><th>Screenings</th><th>Tickets</th>
+            <th>Revenue ($)</th><th>Budget ($)</th><th>Avg Occupancy</th>
+            <th>Avg Ticket ($)</th><th>Concession Est. ($)</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </section>
+
+    <section id="tab-screenings" class="tab-panel">
+      <h2>Screening Log</h2>
+      <table id="screenings-table">
+        <thead>
+          <tr>
+            <th>Code</th><th>Date</th><th>Genre</th><th>Film</th><th>Screen</th>
+            <th>Time</th><th>Capacity</th><th>Tickets</th><th>Revenue ($)</th>
+            <th>Occupancy</th><th>Customer Type</th><th>Format</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </section>
+
+    <section id="tab-scenario" class="tab-panel">
+      <h2>Revenue Scenario Model</h2>
+      <form id="scenario-form" class="scenario-form">
+        <label>Annual Screenings <input type="number" name="annual_screenings" required></label>
+        <label>Avg Seat Capacity <input type="number" name="avg_seat_capacity" required></label>
+        <label>Current Occupancy % <input type="number" step="0.01" name="current_occupancy_pct" required></label>
+        <label>Target Occupancy % <input type="number" step="0.01" name="target_occupancy_pct" required></label>
+        <label>Avg Ticket Price ($) <input type="number" step="0.01" name="avg_ticket_price" required></label>
+        <label>Concession Ratio <input type="number" step="0.01" name="concession_revenue_ratio" required></label>
+        <label>Annual Fixed Costs ($) <input type="number" step="1" name="annual_fixed_costs" required></label>
+        <label>Film Hire Ratio <input type="number" step="0.01" name="film_hire_ratio" required></label>
+        <button type="submit">Run Scenario</button>
+      </form>
+      <div class="kpi-grid" id="scenario-results"></div>
+    </section>
+  </main>
+
+  <footer>
+    <p>API docs available at <code>/docs</code>. Backend serves this UI directly.</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
